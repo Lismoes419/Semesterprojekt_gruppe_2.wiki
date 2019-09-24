@@ -1,4 +1,3 @@
-Gruppekontrakt
 Arbejdstider
 -	Vi møder fast hver tirsdag fra 8-12 (længere hvis nødvendigt). For mødetidspunktet gælder det akademiske kvarter. Hertil evt. Forsinkelser, hvis disse er informeret videre til gruppen.
 -	Eventuel rykning af mødetidspunktet kan forekomme efter aftale med gruppe og vejleder.
