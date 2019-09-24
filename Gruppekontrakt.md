@@ -51,6 +51,7 @@ Jakob Rassmusen
 
 Vejleder
 Erik Sørensen
+-       40330066
 -	erso@mmmi.sdu.dk
 
 
