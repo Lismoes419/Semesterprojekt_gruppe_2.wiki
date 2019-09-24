@@ -6,7 +6,7 @@
         for et vejledermøde. 
         Hertil skal der være sendt en dagsorden og spørgsmål senest kl. 16 
         dagen før.
--       Henvendelse til Erik på mail, skal ALLE være tilføjet til CC'en så alle modtager mailen. 
+- Henvendelse til Erik på mail, skal ALLE være tilføjet til CC'en så alle modtager mailen. 
 
 
 Kontaktoplysninger
