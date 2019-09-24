@@ -44,7 +44,7 @@ Emil Christensen
 - 29467112
 - emchr10@student.sdu.dk
 
-Jakob Rassmusen
+Jakob Rasmusen
 - 52405662
 - jakra19@student.sdu.dk
 
