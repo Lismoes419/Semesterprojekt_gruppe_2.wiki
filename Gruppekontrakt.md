@@ -24,8 +24,8 @@
 Misligholdelse af aftalen medfører at gruppen evaluerer konsekvenserne, som kan indebære alt fra kage til inddragelse af vejleder.
 
 **Kontaktoplysninger**
-
 _Gruppemedlemmer_
+
 Abdul Wahib Akhtar
 - 27117352
 - abakh19@student.sdu.dk
