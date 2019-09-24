@@ -1,0 +1,11 @@
+Dagsorden: 
+- Valg af referent.
+- Møde med Erik.
+- Problemformulering.
+- Spørgsmål til poster.
+- Evt. spørgsmål til udleveret World of Zuul kode.
+- Forventninger til rapporten (Hvem har lavet hvad, hvem har skrevet hvad osv.).
+- Gennemgang af alles løsningsforslag til World of Zuul kode (lav 2 nye rum med passende tekst).
+- Gennemgang af de resterende klasser.
+- Valg af verdensmål ud fra verdensmål 1(2) og 14.
+- Ny dagsorden.
