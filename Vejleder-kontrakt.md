@@ -2,14 +2,15 @@
 -	Af vejleder forventes det at, der leveres en seriøs vejledning, modsat levere vi også en seriøs forberedelse til 
         denne. Dertil at vi til hver en tid har mulighed for at stille relevante spørgsmål, med svar inden for en rimelig 
         tidsramme.
--	Vi ønsker ikke et fast mødetidspunkt med vejleder, men ønsker derimod vejledningsmøder når dette er nødvendigt i 
-        forhold til projektet. Hertil skal der være sendt en dagsorden, mødetidspunkt og evt. spørgsmål senest kl. 16 
-        dagen før, ellers må det antages at vi ikke ønsker vejledning pågældende den dag.
+-	Vi ønsker fast mødetidspunkt med vejleder hver tirsdag 9:30, medmindre vi aflyser mødet grundet der ikke er behov 
+        for et vejledermøde. 
+        Hertil skal der være sendt en dagsorden og spørgsmål senest kl. 16 
+        dagen før.
+-       Henvendelse til Erik på mail, skal ALLE være tilføjet til CC'en så alle modtager mailen. 
 
 
 Kontaktoplysninger
 Gruppemedlemmer
-
 Abdul Wahib Akhtar
 -	27117352
 -	abakh19@student.sdu.dk
